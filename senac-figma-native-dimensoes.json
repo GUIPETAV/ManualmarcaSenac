@@ -1,0 +1,34 @@
+{
+  "min-size": {
+    "print-vertical-mm": {
+      "$type": "number",
+      "$value": 18
+    },
+    "print-isolado-mm": {
+      "$type": "number",
+      "$value": 16
+    },
+    "digital-vertical-px": {
+      "$type": "number",
+      "$value": 51
+    },
+    "digital-isolado-px": {
+      "$type": "number",
+      "$value": 48
+    },
+    "contorno-max-mm": {
+      "$type": "number",
+      "$value": 16
+    },
+    "contorno-min-mm": {
+      "$type": "number",
+      "$value": 7
+    }
+  },
+  "clear-space": {
+    "module-x-multiplier": {
+      "$type": "number",
+      "$value": 2
+    }
+  }
+}

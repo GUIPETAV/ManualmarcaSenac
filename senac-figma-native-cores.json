@@ -1,0 +1,281 @@
+{
+  "brand": {
+    "azul-senac": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0,
+          0.290196,
+          0.552941
+        ],
+        "alpha": 1,
+        "hex": "#004A8D"
+      }
+    },
+    "laranja-senac": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.968627,
+          0.580392,
+          0.113725
+        ],
+        "alpha": 1,
+        "hex": "#F7941D"
+      }
+    },
+    "laranja-claro": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.992157,
+          0.756863,
+          0.501961
+        ],
+        "alpha": 1,
+        "hex": "#FDC180"
+      }
+    }
+  },
+  "apoio": {
+    "01-azul-marinho": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.094118,
+          0.109804,
+          0.286275
+        ],
+        "alpha": 1,
+        "hex": "#181C49"
+      }
+    },
+    "02-azul-royal": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.003922,
+          0.188235,
+          0.643137
+        ],
+        "alpha": 1,
+        "hex": "#0130A4"
+      }
+    },
+    "03-azul-acinzentado": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.466667,
+          0.517647,
+          0.67451
+        ],
+        "alpha": 1,
+        "hex": "#7784AC"
+      }
+    },
+    "04-cinza-claro": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.74902,
+          0.768627,
+          0.8
+        ],
+        "alpha": 1,
+        "hex": "#BFC4CC"
+      }
+    },
+    "05-azul-ceu": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.305882,
+          0.690196,
+          0.980392
+        ],
+        "alpha": 1,
+        "hex": "#4EB0FA"
+      }
+    },
+    "06-azul-violeta": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.309804,
+          0.478431,
+          0.984314
+        ],
+        "alpha": 1,
+        "hex": "#4F7AFB"
+      }
+    },
+    "07-roxo": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.282353,
+          0.223529,
+          0.701961
+        ],
+        "alpha": 1,
+        "hex": "#4839B3"
+      }
+    },
+    "08-verde-petroleo": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.023529,
+          0.466667,
+          0.498039
+        ],
+        "alpha": 1,
+        "hex": "#06777F"
+      }
+    },
+    "09-verde-agua-escuro": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0,
+          0.607843,
+          0.662745
+        ],
+        "alpha": 1,
+        "hex": "#009BA9"
+      }
+    },
+    "10-verde-agua-claro": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.203922,
+          0.937255,
+          0.858824
+        ],
+        "alpha": 1,
+        "hex": "#34EFDB"
+      }
+    },
+    "11-verde-limao": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.847059,
+          0.976471,
+          0.070588
+        ],
+        "alpha": 1,
+        "hex": "#D8F912"
+      }
+    },
+    "12-verde-oliva": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.639216,
+          0.796078,
+          0.0
+        ],
+        "alpha": 1,
+        "hex": "#A3CB00"
+      }
+    },
+    "13-amarelo-ouro": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.964706,
+          0.745098,
+          0.0
+        ],
+        "alpha": 1,
+        "hex": "#F6BE00"
+      }
+    },
+    "14-laranja-apoio": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.94902,
+          0.568627,
+          0.0
+        ],
+        "alpha": 1,
+        "hex": "#F29100"
+      }
+    },
+    "15-vermelho-coral": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.988235,
+          0.27451,
+          0.160784
+        ],
+        "alpha": 1,
+        "hex": "#FC4629"
+      }
+    },
+    "16-pink-magenta": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.976471,
+          0.082353,
+          0.403922
+        ],
+        "alpha": 1,
+        "hex": "#F91567"
+      }
+    }
+  },
+  "monocromatico": {
+    "prata": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.752941,
+          0.752941,
+          0.752941
+        ],
+        "alpha": 1,
+        "hex": "#C0C0C0"
+      }
+    },
+    "dourado": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.788235,
+          0.662745,
+          0.294118
+        ],
+        "alpha": 1,
+        "hex": "#C9A94B"
+      }
+    }
+  }
+}

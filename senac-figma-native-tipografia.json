@@ -1,0 +1,26 @@
+{
+  "institucional-impresso": {
+    "$type": "fontFamily",
+    "$value": "Helvetica Neue LT Pro"
+  },
+  "institucional-sinalizacao": {
+    "$type": "fontFamily",
+    "$value": "Helvetica Neue LT Pro Condensed"
+  },
+  "digital-verdana": {
+    "$type": "fontFamily",
+    "$value": "Verdana"
+  },
+  "digital-arial": {
+    "$type": "fontFamily",
+    "$value": "Arial"
+  },
+  "titulos-institucionais": {
+    "$type": "fontFamily",
+    "$value": "Comercio Sans"
+  },
+  "logotipo": {
+    "$type": "fontFamily",
+    "$value": "Gotham"
+  }
+}
