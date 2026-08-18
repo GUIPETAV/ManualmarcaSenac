@@ -1,0 +1,15 @@
+:root {
+  --senac-brand-azul: #004A8D;
+  --senac-brand-laranja: #F7941D;
+  --senac-brand-laranja-claro: #FDC180;
+
+  --senac-apoio-azul-marinho: #181C49;
+  --senac-apoio-vermelho-coral: #FC4629;
+
+  --senac-space-min-digital-vertical-px: 51;
+  --senac-space-min-digital-isolado-px: 48;
+  --senac-space-clear-space-multiplier: 2;
+
+  --senac-font-institucional: "Helvetica Neue LT Pro", Arial, sans-serif;
+  --senac-font-digital: "Verdana", sans-serif;
+}
