@@ -11,7 +11,13 @@
 
 </div>
 
-Repositório dedicado à documentação e padronização visual da identidade institucional do Senac, contendo tokens de design em formato JSON para uso em projetos digitais, materiais institucionais e sistemas de design.
+Repositório desenvolvido para uso didático e prático por alunos e instrutores do Senac, com a finalidade de facilitar o acesso aos tokens e diretrizes visuais da identidade institucional da marca.
+
+Este material foi organizado para apoiar o ensino, a padronização visual e a aplicação correta dos elementos da marca em projetos digitais, materiais institucionais e atividades acadêmicas.
+
+> Referência oficial da marca: [Manual da Marca Senac](https://dn.senac.br/imprensa/manual-da-marca/)
+
+---
 
 ## Visão Geral
 
@@ -22,8 +28,21 @@ Este projeto reúne os principais elementos visuais da marca em arquivos estrutu
 - campanhas e materiais institucionais
 - bibliotecas de componentes
 - sistemas de design
+- atividades acadêmicas e projetos de alunos
 
 A organização foi pensada para permitir reutilização, manutenção e escalabilidade em projetos que necessitam seguir a linguagem visual oficial do Senac.
+
+---
+
+## Público-Alvo
+
+Este repositório é especialmente útil para:
+
+- alunos do Senac
+- instrutores e professores
+- equipes de design e comunicação
+- estudantes de tecnologia, comunicação e design
+- projetos acadêmicos que precisam seguir a identidade visual institucional
 
 ---
 
@@ -40,7 +59,7 @@ A organização foi pensada para permitir reutilização, manutenção e escalab
 
 ## Objetivo
 
-O objetivo deste repositório é padronizar os principais elementos visuais da marca Senac e disponibilizá-los em um formato facilmente reutilizável por designers, desenvolvedores e equipes de comunicação.
+O objetivo deste repositório é padronizar os principais elementos visuais da marca Senac e disponibilizá-los em um formato facilmente reutilizável para uso educacional, acadêmico e profissional.
 
 ---
 
@@ -163,6 +182,7 @@ Esses valores podem ser utilizados em:
 - cards e módulos
 - materiais institucionais
 - interfaces responsivas
+- atividades propostas em sala de aula
 
 ---
 
@@ -173,12 +193,15 @@ Esses valores podem ser utilizados em:
 - Use a tipografia apropriada ao contexto e ao objetivo visual.
 - Preserve a legibilidade e a hierarquia visual da marca.
 - Evite aplicar cores fora do sistema sem justificativa funcional ou institucional.
+- Em aulas e projetos acadêmicos, utilize os padrões da marca para reforçar o aprendizado da identidade visual institucional.
 
 ---
 
 ## Observações
 
 Este repositório não é uma aplicação executável em front-end ou back-end. Ele funciona como base documental e de design tokens, voltada para consistência visual e organização da identidade da marca Senac.
+
+A referência oficial da marca pode ser consultada em: [Manual da Marca Senac](https://dn.senac.br/imprensa/manual-da-marca/)
 
 ---
 
@@ -192,11 +215,21 @@ Contribuições são bem-vindas para:
 - incluir novos elementos da marca
 - melhorar a estrutura de organização do repositório
 
+Este repositório também pode ser usado como base para apresentações, exercícios e projetos de alunos em contextos de ensino.
+
 ---
 
-## Uso Institucional
+## Uso Institucional e Didático
 
-Este material foi organizado para orientar e facilitar o uso da identidade visual do Senac em contextos de design e comunicação. Antes de aplicar os ativos em materiais externos ou institucionais, verifique as diretrizes vigentes da organização.
+Este material foi organizado para orientar e facilitar o uso da identidade visual do Senac em contextos de design, comunicação e ensino. Antes de aplicar os ativos em materiais externos ou institucionais, verifique as diretrizes vigentes da organização.
+
+Para uso em sala de aula, o repositório pode servir como referência para:
+
+- apresentação da identidade visual
+- exercícios de design
+- projetos de interface
+- estudos de marca
+- práticas de padronização visual
 
 ---
 
@@ -208,12 +241,14 @@ Este material foi organizado para orientar e facilitar o uso da identidade visua
 | Dimensões | Padronização de espaçamento e proporção |
 | Tipografia | Fontes e estilos oficiais |
 | Objetivo | Garantir consistência visual e profissionalismo |
+| Uso | Didático, acadêmico e institucional |
 
 ---
 
 ## Repositório
 
 - GitHub: https://github.com/GUIPETAV/ManualmarcaSenac
+- Fonte oficial: https://dn.senac.br/imprensa/manual-da-marca/
 
 ---
 
