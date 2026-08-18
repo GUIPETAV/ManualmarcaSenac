@@ -1,29 +1,60 @@
 # Manual de Marca Senac
 
-Este repositório reúne os tokens de marca do Senac em formato JSON para uso em ferramentas de design, prototipagem e sistemas de design.
+<div align="center">
 
-Ele centraliza as principais definições visuais da identidade institucional, incluindo:
+![GitHub repo](https://img.shields.io/badge/GitHub-ManualmarcaSenac-181717?logo=github)
+![Design Tokens](https://img.shields.io/badge/Type-Design%20Tokens-004A8D)
+![JSON](https://img.shields.io/badge/Format-JSON-FF6B35)
+![Figma Ready](https://img.shields.io/badge/Ready-Figma%20Friendly-00A3A3)
 
-- Cores da marca e apoio
-- Dimensões e espaçamento
-- Tipografia
+[![Repository](https://img.shields.io/badge/Repository-https%3A%2F%2Fgithub.com%2FGUIPETAV%2FManualmarcaSenac-000000?logo=github)](https://github.com/GUIPETAV/ManualmarcaSenac)
 
-A estrutura foi pensada para facilitar a reutilização em projetos de interface, documentação visual e padronização de componentes.
+</div>
 
-## Estrutura do repositório
+Repositório dedicado à documentação e padronização visual da identidade institucional do Senac, contendo tokens de design em formato JSON para uso em projetos digitais, materiais institucionais e sistemas de design.
 
-- `senac-figma-native-cores.json` — paleta de cores da marca
-- `senac-figma-native-dimensoes.json` — regras de tamanho e espaçamento
-- `senac-figma-native-tipografia.json` — famílias tipográficas
-- `README.md` — documentação do repositório
+## Visão Geral
 
-## Como usar
+Este projeto reúne os principais elementos visuais da marca em arquivos estruturados, facilitando a aplicação consistente da identidade em:
 
-### 1. Entendendo os arquivos JSON
+- interfaces digitais
+- protótipos
+- campanhas e materiais institucionais
+- bibliotecas de componentes
+- sistemas de design
 
-Os arquivos são estruturados em formato de tokens, seguindo uma organização fácil de importar em ferramentas como Figma, Tokens Studio ou outros sistemas de design.
+A organização foi pensada para permitir reutilização, manutenção e escalabilidade em projetos que necessitam seguir a linguagem visual oficial do Senac.
 
-Exemplo de estrutura de cores:
+---
+
+## Estrutura do Repositório
+
+| Arquivo | Descrição |
+| --- | --- |
+| `senac-figma-native-cores.json` | Paleta de cores oficiais da marca |
+| `senac-figma-native-dimensoes.json` | Regras de tamanho, espaçamento e proporção |
+| `senac-figma-native-tipografia.json` | Famílias tipográficas da identidade visual |
+| `README.md` | Documentação do repositório |
+
+---
+
+## Objetivo
+
+O objetivo deste repositório é padronizar os principais elementos visuais da marca Senac e disponibilizá-los em um formato facilmente reutilizável por designers, desenvolvedores e equipes de comunicação.
+
+---
+
+## Tokens Disponíveis
+
+### 1. Cores
+
+O arquivo `senac-figma-native-cores.json` contém a paleta oficial da marca, organizada em:
+
+- `brand` — cores principais
+- `apoio` — cores complementares
+- `monocromatico` — tons neutros e de destaque
+
+Exemplo:
 
 ```json
 {
@@ -41,39 +72,24 @@ Exemplo de estrutura de cores:
 }
 ```
 
-Esse token representa a cor principal da marca, com o valor hex `#004A8D`.
+Principais tokens de marca:
 
-### 2. Cores
+| Token | Valor |
+| --- | --- |
+| `brand.azul-senac` | `#004A8D` |
+| `brand.laranja-senac` | `#F7941D` |
+| `brand.laranja-claro` | `#FDC180` |
+| `apoio.01-azul-marinho` | `#181C49` |
+| `apoio.15-vermelho-coral` | `#FC4629` |
 
-O arquivo `senac-figma-native-cores.json` contém:
+### 2. Dimensões
 
-- cores da marca (`brand`)
-- cores de apoio (`apoio`)
-- paleta monocromática (`monocromatico`)
+O arquivo `senac-figma-native-dimensoes.json` define valores de:
 
-Essas cores podem ser usadas para:
-
-- fundos
-- botões
-- textos
-- destaques visuais
-- gráficos e materiais institucionais
-
-Exemplos de tokens:
-
-- `brand.azul-senac`
-- `brand.laranja-senac`
-- `apoio.01-azul-marinho`
-- `apoio.15-vermelho-coral`
-
-### 3. Dimensões
-
-O arquivo `senac-figma-native-dimensoes.json` define valores usados para:
-
-- tamanhos mínimos
+- tamanho mínimo
 - espaçamento
-- proporções
-- áreas de contorno
+- proporção
+- área de contorno
 
 Exemplo:
 
@@ -88,74 +104,121 @@ Exemplo:
 }
 ```
 
-Esses valores ajudam a manter consistência visual e acessibilidade em layouts digitais e impressos.
+Valores relevantes:
 
-### 4. Tipografia
+| Token | Valor |
+| --- | --- |
+| `min-size.print-vertical-mm` | `18` |
+| `min-size.print-isolado-mm` | `16` |
+| `min-size.digital-vertical-px` | `51` |
+| `min-size.digital-isolado-px` | `48` |
+| `clear-space.module-x-multiplier` | `2` |
 
-O arquivo `senac-figma-native-tipografia.json` mantém as famílias tipográficas definidas pela marca.
+### 3. Tipografia
 
-Exemplos:
+O arquivo `senac-figma-native-tipografia.json` reúne as famílias tipográficas oficiais da marca.
 
-- `institucional-impresso`: "Helvetica Neue LT Pro"
-- `digital-verdana`: "Verdana"
-- `logotipo`: "Gotham"
+Exemplo:
 
-Esses tokens podem ser aplicados em:
+```json
+{
+  "institucional-impresso": {
+    "$type": "fontFamily",
+    "$value": "Helvetica Neue LT Pro"
+  }
+}
+```
 
-- títulos institucionais
-- textos digitais
-- sinalização
-- identidade visual
+Famílias tipográficas:
 
-## Como importar no Figma
+| Token | Valor |
+| --- | --- |
+| `institucional-impresso` | `Helvetica Neue LT Pro` |
+| `institucional-sinalizacao` | `Helvetica Neue LT Pro Condensed` |
+| `digital-verdana` | `Verdana` |
+| `digital-arial` | `Arial` |
+| `titulos-institucionais` | `Comercio Sans` |
+| `logotipo` | `Gotham` |
 
-Se você estiver utilizando o Figma com Tokens Studio ou outro plugin compatível:
+---
 
-1. Abra o projeto no Figma.
+## Como Usar
+
+### Importação em ferramentas de design
+
+Se você estiver trabalhando com Figma, Tokens Studio ou outra ferramenta que suporte tokens em JSON:
+
+1. Abra o projeto desejado.
 2. Importe o arquivo JSON correspondente.
-3. Verifique se os tokens foram reconhecidos como `color`, `fontFamily` ou `number`.
-4. Aplique os tokens nos componentes, estilos e layouts.
+3. Verifique se os tokens foram interpretados corretamente.
+4. Aplique os valores em estilos, componentes e layouts.
 
-## Regras de uso
+### Aplicação prática
 
-Para manter a identidade visual consistente, siga estas diretrizes:
+Esses valores podem ser utilizados em:
 
-- use as cores oficiais antes de criar variações improvisadas
-- mantenha o espaçamento conforme os tokens definidos
-- prefira fontes da família institucional e digital da marca
-- use a paleta de apoio com moderação para manter a hierarquia visual
+- fundos e superfícies
+- textos e títulos
+- botões e CTAs
+- cards e módulos
+- materiais institucionais
+- interfaces responsivas
 
-## Quando usar este repositório
+---
 
-Este repositório é útil quando você precisa:
+## Boas Práticas
 
-- padronizar visualmente materiais do Senac
-- usar a identidade visual em interfaces digitais
-- criar componentes com a paleta oficial
-- manter consistência entre design e desenvolvimento
+- Prefira sempre os tokens oficiais antes de criar variações improvisadas.
+- Mantenha os espaçamentos e proporções conforme os valores definidos.
+- Use a tipografia apropriada ao contexto e ao objetivo visual.
+- Preserve a legibilidade e a hierarquia visual da marca.
+- Evite aplicar cores fora do sistema sem justificativa funcional ou institucional.
+
+---
 
 ## Observações
 
-Este projeto não é uma aplicação executável em browser ou backend. Ele funciona como base de design tokens para uso em produtos, layouts e materiais gráficos.
+Este repositório não é uma aplicação executável em front-end ou back-end. Ele funciona como base documental e de design tokens, voltada para consistência visual e organização da identidade da marca Senac.
+
+---
 
 ## Contribuição
 
-Se quiser evoluir esse repositório, você pode:
+Contribuições são bem-vindas para:
 
-- adicionar novos tokens
-- ajustar valores existentes
+- ampliar a paleta de tokens
 - documentar novas regras de uso
-- incluir outros recursos visuais da marca
+- ajustar definições visuais
+- incluir novos elementos da marca
+- melhorar a estrutura de organização do repositório
 
-## Licença
+---
 
-Este repositório foi organizado para uso de documentação e padronização visual da marca Senac. Verifique a política institucional antes de aplicar os ativos em materiais públicos ou institucionais.
+## Uso Institucional
 
-## Resumo rápido
+Este material foi organizado para orientar e facilitar o uso da identidade visual do Senac em contextos de design e comunicação. Antes de aplicar os ativos em materiais externos ou institucionais, verifique as diretrizes vigentes da organização.
 
-- `cores` = identidade visual
-- `dimensões` = espaçamento e proporção
-- `tipografia` = famílias tipográficas
-- objetivo = padronizar a marca em projetos digitais e impressos
+---
 
-Se quiser, o próximo passo pode ser criar uma versão com exemplos de uso em HTML, CSS, React ou Figma.
+## Resumo
+
+| Categoria | Função |
+| --- | --- |
+| Cores | Identidade visual da marca |
+| Dimensões | Padronização de espaçamento e proporção |
+| Tipografia | Fontes e estilos oficiais |
+| Objetivo | Garantir consistência visual e profissionalismo |
+
+---
+
+## Repositório
+
+- GitHub: https://github.com/GUIPETAV/ManualmarcaSenac
+
+---
+
+<div align="center">
+
+Made with care for consistent brand usage.
+
+</div>
